@@ -33,3 +33,22 @@ https://www.freetogame.com/api/games?category=strategy
 - A-Z ve Z-A alfabetik sıralama özelliği.
 - PC ve Tarayıcı platform bilgilerini gösterme.
 - Oyun detaylarını görüntüleme.
+- 
+## Uygulama Ekranları
+
+### 1. Oyun Listesi
+Strateji kategorisindeki ücretsiz oyunlar listelenecektir.
+Oyun adı, görseli ve platform bilgisi gösterilecektir.
+
+### 2. Oyun Detayları
+Seçilen oyunun açıklaması, yayın tarihi ve diğer
+detaylı bilgileri gösterilecektir.
+
+### 3. Kaydedilenler
+Kullanıcının kaydettiği oyunlar bu ekranda listelenecektir.
+
+## Navigasyon
+
+Uygulamada ekranlar arasında geçiş yapmak için
+React Navigation kullanılacaktır.
+
